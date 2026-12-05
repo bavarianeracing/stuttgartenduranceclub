@@ -3,5 +3,12 @@
   "compatibility_date": "2026-12-05",
   "assets": {
     "directory": "."
-  }
+  },
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "stuttgartenduranceclub.com",
+      "custom_domain": true
+    }
+  ]
 }
