@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@48,400&display=swap");
+
 :root {
   --ink: #141416;
   --muted: #525258;
@@ -125,7 +127,7 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
 }
 .experience-card span {
   padding: clamp(14px, 2.5vw, 36px);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: "Bodoni Moda", Didot, Georgia, serif;
   font-size: clamp(20px, 3vw, 42px);
   font-weight: 400;
   letter-spacing: -.025em;
