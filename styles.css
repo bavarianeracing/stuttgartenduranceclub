@@ -85,3 +85,58 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
 @media (max-width: 650px) {
   .masthead nav { column-gap: 16px; row-gap: 8px; }
 }
+
+.experience-section {
+  padding-block: clamp(48px, 7vw, 92px);
+}
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2.4vw, 32px);
+  align-items: stretch;
+}
+.experience-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 3 / 4;
+  background: #24232b;
+  color: white;
+  text-decoration: none;
+}
+.experience-card img,
+.experience-card::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.experience-card img {
+  object-fit: cover;
+  z-index: -2;
+}
+.experience-card::after {
+  content: "";
+  background: linear-gradient(0deg, #000e, transparent 55%);
+  z-index: -1;
+}
+.experience-card span {
+  padding: clamp(14px, 2.5vw, 36px);
+  font-size: clamp(20px, 3vw, 42px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+.experience-card:hover span,
+.experience-card:focus-visible span {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+@media (max-width: 650px) {
+  .experience-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .experience-card span {
+    font-size: clamp(28px, 7vw, 42px);
+  }
+}
