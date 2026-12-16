@@ -193,37 +193,18 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
   position: relative;
   isolation: isolate;
   display: grid;
-  align-items: center;
-  min-height: clamp(220px, 25vw, 330px);
   border-radius: clamp(14px, 1.5vw, 22px);
   overflow: hidden;
   background: #24232b;
   color: white;
 }
-.class-banner img,
-.class-banner::after {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
 .class-banner img {
-  z-index: -2;
-  object-fit: cover;
-  object-position: right center;
-}
-.class-banner::after {
-  content: "";
-  z-index: -1;
-  background: linear-gradient(90deg, #09090bf2, #09090bc7 32%, transparent 78%);
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .class-banner-content {
-  width: min(100%, 480px);
-  padding: clamp(18px, 3vw, 42px);
-}
-.class-banner h3 {
-  margin: 0 0 18px;
-  font: 400 clamp(29px, 4vw, 52px)/1.05 "Bodoni Moda", Didot, Georgia, serif;
+  padding: 14px clamp(16px, 3vw, 42px);
 }
 .class-banner details + details {
   margin-top: 8px;
@@ -243,17 +224,4 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
 }
 .class-banner details p {
   margin: 8px 0 0;
-}
-@media (max-width: 650px) {
-  .class-banner {
-    min-height: 0;
-  }
-  .class-banner img {
-    position: static;
-    height: auto;
-    aspect-ratio: 3 / 1;
-  }
-  .class-banner::after {
-    display: none;
-  }
 }
