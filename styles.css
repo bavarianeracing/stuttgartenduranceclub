@@ -101,6 +101,8 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
   display: flex;
   align-items: flex-end;
   aspect-ratio: 3 / 4;
+  border-radius: clamp(14px, 1.5vw, 22px);
+  overflow: hidden;
   background: #24232b;
   color: white;
   text-decoration: none;
@@ -123,8 +125,10 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
 }
 .experience-card span {
   padding: clamp(14px, 2.5vw, 36px);
+  font-family: Georgia, 'Times New Roman', serif;
   font-size: clamp(20px, 3vw, 42px);
-  font-weight: 800;
+  font-weight: 400;
+  letter-spacing: -.025em;
   line-height: 1.1;
 }
 .experience-card:hover span,
