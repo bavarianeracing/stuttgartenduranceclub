@@ -150,6 +150,13 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
 .experience-page {
   align-items: center;
 }
+.race.car-show-page {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+}
+.experience-page.car-show-page figure {
+  width: 100%;
+}
 .experience-page h1 {
   margin-block: 18px 14px;
 }
