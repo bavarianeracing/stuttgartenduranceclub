@@ -146,3 +146,33 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
     font-size: clamp(28px, 7vw, 42px);
   }
 }
+
+.experience-page {
+  align-items: center;
+}
+.experience-page h1 {
+  margin-block: 18px 14px;
+}
+.experience-page h2 {
+  font-size: clamp(25px, 3vw, 42px);
+}
+.experience-page figure {
+  margin: 0;
+  width: min(100%, 440px);
+  justify-self: center;
+}
+.experience-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: clamp(14px, 1.5vw, 22px);
+}
+.experience-page figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.masthead [aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
