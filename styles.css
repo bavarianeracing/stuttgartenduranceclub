@@ -337,8 +337,7 @@ main .action:focus-visible {
 .rules-grid .action:focus-visible {
   background-color: white;
 }
-main .inner h1::before,
-main .inner h2::before {
+main .inner h1::before {
   content: "";
   display: block;
   width: 40px;
