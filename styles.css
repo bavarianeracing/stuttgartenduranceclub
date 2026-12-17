@@ -383,3 +383,36 @@ main .inner h1::before {
 @media (max-width: 650px) {
   .festival-vip-gallery { grid-template-columns: minmax(0, 1fr); }
 }
+
+.event-countdown {
+  padding: 15px var(--gutter) 13px;
+  background: var(--ink);
+  color: white;
+  text-align: center;
+}
+.countdown-clock:not([hidden]) {
+  display: inline-grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 7px;
+}
+.countdown-clock div {
+  display: grid;
+  min-width: clamp(62px, 14vw, 102px);
+  padding: 0 6px;
+}
+.countdown-clock div + div { border-left: 1px solid #fff4; }
+.countdown-clock strong {
+  color: var(--sec-yellow);
+  font: 400 clamp(27px, 5vw, 39px)/1.1 "Bodoni Moda", Georgia, serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.countdown-clock span {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.countdown-date {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}

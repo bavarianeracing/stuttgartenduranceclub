@@ -6,7 +6,8 @@
 <meta name="description" content="Explore Acht Stunden at Buttonwillow Raceway Park, a Porsche-only endurance race with a festival and Porsche car show.">
 <link rel="canonical" href="https://stuttgartenduranceclub.com/">
 <title>Stuttgart Endurance Club</title>
-<link rel="stylesheet" href="styles.css?v=sec-yellow">
+<link rel="stylesheet" href="styles.css?v=countdown">
+<script src="countdown.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -24,12 +25,21 @@
   <a class="action" href="/race.html#team-interest">Team Interest</a>
 </header>
 <main id="main">
+  <section class="event-countdown" aria-label="Countdown to Acht Stunden">
+    <div class="countdown-clock" role="timer" aria-live="off" hidden>
+      <div><strong data-countdown="days">00</strong><span>Days</span></div>
+      <div><strong data-countdown="hours">00</strong><span>Hours</span></div>
+      <div><strong data-countdown="minutes">00</strong><span>Minutes</span></div>
+      <div><strong data-countdown="seconds">00</strong><span>Seconds</span></div>
+    </div>
+    <p class="countdown-date"><time datetime="2027-09-05" data-race-start="2027-09-05T09:00:00-07:00">September 5, 2027</time></p>
+  </section>
   <section class="poster-hero" aria-labelledby="club-title">
     <div class="poster-heading">
       <img class="poster-crest" src="assets/sec-official-logo.webp" width="680" height="834" alt="">
       <h1 id="club-title">Stuttgart Endurance Club</h1>
       <h2>Acht Stunden</h2>
-      <p class="poster-date"><time datetime="2027-09-05">September 5, 2027</time> · Buttonwillow Raceway Park</p>
+      <p class="poster-date">Buttonwillow Raceway Park</p>
     </div>
     <img class="poster-car" src="assets/acht-stunden-gt3-rsr.webp" width="1500" height="500" fetchpriority="high" alt="Silver number 91 Porsche 911 GT3 RSR in side profile">
     <div class="poster-footer">
