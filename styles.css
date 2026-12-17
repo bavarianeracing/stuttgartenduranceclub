@@ -355,3 +355,31 @@ main .inner h1::before {
   height: auto;
   border-radius: clamp(14px, 1.5vw, 22px);
 }
+
+.festival-vip {
+  padding-bottom: clamp(48px, 7vw, 92px);
+}
+.festival-vip p {
+  max-width: 68ch;
+}
+.festival-vip-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.34fr) minmax(0, 1fr);
+  gap: clamp(14px, 2vw, 28px);
+  margin-top: 24px;
+}
+.festival-vip-gallery figure { margin: 0; }
+.festival-vip-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: clamp(14px, 1.5vw, 22px);
+}
+.festival-vip-gallery figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (max-width: 650px) {
+  .festival-vip-gallery { grid-template-columns: minmax(0, 1fr); }
+}
