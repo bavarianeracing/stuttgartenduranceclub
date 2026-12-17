@@ -4,6 +4,7 @@
   --ink: #141416;
   --muted: #525258;
   --line: #ebebed;
+  --sec-yellow: #ffd000;
   --red: #9d1c28;
   --gutter: clamp(20px, 5vw, 70px);
   font-family: "Instrument Sans", Arial, sans-serif;
@@ -261,7 +262,7 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
 }
 .rules-grid summary:hover,
 .rules-grid details[open] summary {
-  background: #f5f5f6;
+  background: linear-gradient(110deg, #fff8cf, #fff 85%);
 }
 .rules-grid details p {
   margin: 12px 0 0;
@@ -274,7 +275,7 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
   overflow: hidden;
   padding: clamp(24px, 4vw, 48px) var(--gutter);
   text-align: center;
-  background: linear-gradient(104deg, #fff 0 49%, #ffd000 49% 100%);
+  background: linear-gradient(104deg, #fff 0 49%, var(--sec-yellow) 49% 100%);
 }
 .poster-hero::before {
   content: "";
@@ -316,3 +317,33 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
 .poster-footer p { margin-bottom: 12px; }
 .poster-footer .action { background: var(--ink); color: white; }
 .poster-footer .action:hover { background: white; color: var(--ink); }
+
+.masthead {
+  border-bottom: 2px solid var(--sec-yellow);
+}
+.masthead nav a:hover,
+.masthead [aria-current="page"],
+.experience-card span {
+  text-decoration-color: var(--sec-yellow);
+  text-decoration-thickness: 2px;
+}
+.masthead .action:hover,
+main .action:hover,
+main .action:focus-visible {
+  background-color: var(--sec-yellow);
+  color: var(--ink);
+}
+.rules-grid .action:hover,
+.rules-grid .action:focus-visible {
+  background-color: white;
+}
+main .inner h1::before,
+main .inner h2::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 5px;
+  margin-bottom: 12px;
+  background: var(--sec-yellow);
+  transform: skewX(-14deg);
+}
