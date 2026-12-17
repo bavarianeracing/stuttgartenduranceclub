@@ -346,3 +346,12 @@ main .inner h1::before {
   background: var(--sec-yellow);
   transform: skewX(-14deg);
 }
+
+.zuffenhausen { padding-bottom: clamp(48px, 7vw, 92px); }
+.zuffenhausen p { max-width: 62ch; }
+.zuffenhausen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: clamp(14px, 1.5vw, 22px);
+}
