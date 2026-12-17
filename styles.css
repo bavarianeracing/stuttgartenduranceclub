@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@48,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@48,400&family=Pirata+One&display=swap");
 
 :root {
   --ink: #141416;
@@ -267,3 +267,52 @@ footer p { font-size: 14px; color: var(--muted); margin: 0; }
   margin: 12px 0 0;
   overflow-wrap: anywhere;
 }
+
+.poster-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(24px, 4vw, 48px) var(--gutter);
+  text-align: center;
+  background: linear-gradient(104deg, #fff 0 49%, #ffd000 49% 100%);
+}
+.poster-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 47% 0 0;
+  opacity: .09;
+  background: url("assets/sec-official-logo.webp") center / contain no-repeat;
+  mix-blend-mode: multiply;
+}
+.poster-crest {
+  display: block;
+  width: clamp(46px, 5.5vw, 72px);
+  height: auto;
+  margin: 0 auto 12px;
+  mix-blend-mode: multiply;
+}
+.poster-heading h1 {
+  font-size: clamp(14px, 2vw, 21px);
+  line-height: 1.2;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.poster-heading h2 {
+  font: 400 clamp(58px, 11vw, 152px)/.98 "Pirata One", Georgia, serif;
+  letter-spacing: -.015em;
+  margin: 8px 0 12px;
+}
+.poster-date {
+  font-weight: 700;
+  margin: 0;
+}
+.poster-car {
+  display: block;
+  width: min(100%, 1030px);
+  height: auto;
+  margin: clamp(12px, 2vw, 24px) auto;
+}
+.poster-footer p { margin-bottom: 12px; }
+.poster-footer .action { background: var(--ink); color: white; }
+.poster-footer .action:hover { background: white; color: var(--ink); }
