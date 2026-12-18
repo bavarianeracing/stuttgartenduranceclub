@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://stuttgartenduranceclub.com/interest">
+<title>Acht Stunden Interest Questionnaire | Stuttgart Endurance Club</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.questionnaire { max-width: 780px; padding-block: 48px; }
+.questionnaire h1 { margin-bottom: 18px; }
+.questionnaire fieldset { border: 1px solid var(--line); border-radius: 14px; margin: 0 0 20px; padding: 18px; }
+.questionnaire legend { font-weight: 700; padding-inline: 6px; }
+.questionnaire .choice { display: block; margin-bottom: 8px; }
+.questionnaire .field { display: grid; gap: 5px; margin-bottom: 16px; }
+.questionnaire :is(input:not([type=checkbox]), select, textarea) {
+  width: 100%; min-width: 0; padding: 10px; border: 1px solid #777;
+  border-radius: 6px; font: inherit; color: inherit; background: white;
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="/"><img src="assets/sec-official-logo.webp" width="680" height="834" alt="Stuttgart Endurance Club"></a>
+  <a class="action" href="/">Back to Home</a>
+</header>
+<main class="inner questionnaire">
+  <h1>Acht Stunden Interest Questionnaire</h1>
+  <p>How would you like to be part of Acht Stunden at Buttonwillow? Your answers will help Stuttgart Endurance Club plan the event. This is an expression of interest. Race and show registration will be separate.</p>
+  <p><strong>Preview the questionnaire below.</strong> Online submissions will open soon.</p>
+  <form>
+    <fieldset disabled aria-label="Questionnaire preview">
+    <fieldset>
+      <legend>How would you like to take part?</legend>
+      <p>Select all that apply.</p>
+      <label class="choice"><input type="checkbox" name="participation" value="Race as a driver or team"> Race as a driver or team</label>
+      <label class="choice"><input type="checkbox" name="participation" value="Enter a Porsche in the car show"> Enter a Porsche in the car show</label>
+      <label class="choice"><input type="checkbox" name="participation" value="Watch the race or attend the festival"> Watch the race or attend the festival</label>
+      <label class="choice"><input type="checkbox" name="participation" value="Still deciding"> Still deciding</label>
+    </fieldset>
+    <label class="field">How interested are you?<select name="interest_level" required><option value="">Select one</option><option>Just following along</option><option>Interested and would like details</option><option>Seriously considering it</option><option>Ready to take the next step</option></select></label>
+    <fieldset>
+      <legend>Tell us about your Porsche and racing plans</legend>
+      <label class="field">Porsche year, model, and build or race class (optional)<input name="car" maxlength="180" placeholder="For example, 2003 Porsche 911 Carrera (996)"></label>
+      <label class="field">Do you currently race? (optional)<select name="currently_racing" ><option value="">Select one</option><option>Yes</option><option>I have raced before</option><option>I do track days but do not race</option><option>No</option></select></label>
+      <label class="field">Where do you race? Track, club, or series (optional)<input name="racing_where" maxlength="180"></label>
+      <label class="field">Would you build or prepare a Porsche for Acht Stunden? (optional)<select name="build_plan" ><option value="">Select one</option><option>I already have a race car</option><option>I would prepare a Porsche I own</option><option>I would build or buy a car for the event</option><option>I’m considering it</option><option>No or not applicable</option></select></label>
+    </fieldset>
+    <label class="field">Anything else you’d like us to know? (optional)<textarea name="notes" rows="4" maxlength="1500"></textarea></label>
+    <label class="field">Email address<input type="email" name="email" required autocomplete="email" maxlength="254"></label>
+    <label class="choice"><input type="checkbox" name="email_updates" value="yes"> Email me updates about Acht Stunden.</label>
+    <button class="action" type="button" disabled>Submit interest</button>
+      </fieldset>
+  </form>
+</main>
+</body>
+</html>
