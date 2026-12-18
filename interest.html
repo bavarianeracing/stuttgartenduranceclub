@@ -41,8 +41,8 @@
 <main class="inner questionnaire">
   <h1>Acht Stunden Interest Questionnaire</h1>
   <p>How would you like to be part of Acht Stunden at Buttonwillow? Your answers will help Stuttgart Endurance Club plan the event. This is an expression of interest. Race and show registration will be separate.</p>
-  <p><strong>Test mode.</strong> You can try the questionnaire with sample details. Responses are not sent or saved.</p>
-  <form id="interest-test" method="dialog">
+  <p>Choose how you’d like to take part and let us know if you’d like email updates.</p>
+  <form action="https://script.google.com/macros/s/AKfycbznIjtdgqmYOt28fwpPGhMKZW_XV9QlkhL19e7OY1PXsy5oOH2Z5VJa-xj9zgSvrCZSMg/exec" method="post">
     <fieldset>
       <legend>How would you like to take part?</legend>
       <p>Select all that apply.</p>
@@ -62,22 +62,8 @@
     <label class="field">Anything else you’d like us to know? (optional)<textarea name="notes" rows="4" maxlength="1500"></textarea></label>
     <label class="field">What’s the best email address to reach you?<input type="email" name="email" required autocomplete="email" maxlength="254"></label>
     <label class="choice"><input type="checkbox" name="email_updates" value="yes"> Yes, keep me in the loop with Acht Stunden updates.</label>
-    <button class="action" type="submit">Test questionnaire</button>
-    <p id="interest-test-result" role="status"></p>
+    <button class="action" type="submit">Submit interest</button>
   </form>
 </main>
-<script>
-  const testForm = document.querySelector("#interest-test");
-  const testResult = document.querySelector("#interest-test-result");
-
-  testForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    testResult.textContent = "Test complete. No response was sent or saved.";
-  });
-
-  testForm.addEventListener("input", () => {
-    testResult.textContent = "";
-  });
-</script>
 </body>
 </html>
