@@ -21,6 +21,29 @@
   opacity: .16;
   pointer-events: none;
 }
+.partnership-intro, .partnership-form { max-width: 680px; }
+.partnership-form {
+  margin-top: 32px;
+  padding: clamp(18px, 4vw, 36px);
+  background: #fffe;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px #1414161f;
+}
+.partnership-form h2 { font-size: clamp(26px, 4vw, 38px); }
+.partnership-form fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+.partnership-form label { display: grid; gap: 4px; margin-bottom: 14px; }
+.partnership-form :is(input:not([type=checkbox]), textarea) {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #777;
+  border-radius: 6px;
+  font: inherit;
+  color: inherit;
+  background: white;
+}
+.partnership-form .partnership-options { margin-bottom: 14px; }
+.partnership-options legend { font-weight: 700; margin-bottom: 6px; }
+.partnership-options label { display: flex; align-items: baseline; margin-bottom: 4px; }
 </style>
 </head>
 <body class="partnership-page">
@@ -32,8 +55,31 @@
 <main id="main">
   <section class="inner experience-section" aria-labelledby="page-title">
     <h1 id="page-title">Partnership Interest</h1>
-    <p>Partner with Stuttgart Endurance Club at Acht Stunden, our Porsche endurance race, festival, and car show at Buttonwillow.</p>
-    <p>Details for prospective sponsors and event partners will be posted here.</p>
+    <div class="partnership-intro">
+      <p>Thank you for your interest in partnering with Stuttgart Endurance Club. We value the relationships we build with our drivers, teams, and fans, and we bring that same commitment to the businesses that help make Acht Stunden possible.</p>
+      <p>We’d love to learn what matters to your business and what you’d like to achieve through motorsport. Tell us a little about your goals and the kind of partnership that would serve them. We look forward to exploring what we can build together.</p>
+    </div>
+    <form class="partnership-form" aria-labelledby="partnership-form-title">
+      <h2 id="partnership-form-title">Partnership Questionnaire</h2>
+      <p>Preview the questions below. Online inquiries will open once the form is connected.</p>
+      <fieldset disabled aria-label="Partnership questionnaire preview">
+        <label>Company or organization <input name="company" maxlength="160" required></label>
+        <label>Contact name <input name="contact_name" autocomplete="name" maxlength="120" required></label>
+        <label>Best email to reach you <input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+        <label>Website or social profile (optional) <input name="website" maxlength="240"></label>
+        <fieldset class="partnership-options">
+          <legend>Which opportunities interest you? Select any that apply.</legend>
+          <label><input type="checkbox" name="opportunities" value="Race and awards"> Race and awards sponsorship</label>
+          <label><input type="checkbox" name="opportunities" value="Festival and car show"> Festival and car show activations</label>
+          <label><input type="checkbox" name="opportunities" value="VIP hospitality"> VIP hospitality</label>
+          <label><input type="checkbox" name="opportunities" value="Product or service support"> Product or service support</label>
+          <label><input type="checkbox" name="opportunities" value="Custom partnership"> Custom partnership</label>
+        </fieldset>
+        <label>What would you like this partnership to help your business achieve? <textarea name="goals" rows="4" maxlength="1500" required></textarea></label>
+        <label>Is there a budget range, timeline, or idea you’d like to share? (optional) <textarea name="notes" rows="3" maxlength="1500"></textarea></label>
+        <button class="action" type="button" disabled>Send partnership inquiry</button>
+      </fieldset>
+    </form>
   </section>
 </main>
 </body>
