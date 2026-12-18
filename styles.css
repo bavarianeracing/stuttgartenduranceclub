@@ -416,3 +416,20 @@ main .inner h1::before {
   font-size: 14px;
   font-weight: 700;
 }
+
+.interest-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.masthead .interest-actions .action {
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 3px 12px rgba(20, 20, 22, .12);
+  text-align: center;
+}
+.masthead .interest-actions .action:hover {
+  background: #f5f5f6;
+}
