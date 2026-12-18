@@ -6,8 +6,24 @@
 <link rel="canonical" href="https://stuttgartenduranceclub.com/partnership-interest">
 <title>Partnership Interest | Stuttgart Endurance Club</title>
 <link rel="stylesheet" href="styles.css?v=partnership-interest">
+<style>
+.partnership-page {
+  isolation: isolate;
+  min-height: 100vh;
+  background: white;
+}
+.partnership-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("assets/partnership-handshake.webp") center 53% / cover no-repeat;
+  opacity: .16;
+  pointer-events: none;
+}
+</style>
 </head>
-<body>
+<body class="partnership-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <a class="brand" href="/"><img src="assets/sec-official-logo.webp" width="680" height="834" alt="Stuttgart Endurance Club"></a>
