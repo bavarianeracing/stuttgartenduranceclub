@@ -7,6 +7,20 @@
 <title>Acht Stunden Interest Questionnaire | Stuttgart Endurance Club</title>
 <link rel="stylesheet" href="styles.css">
 <style>
+.interest-page {
+  isolation: isolate;
+  min-height: 100vh;
+  background: #fff;
+}
+.interest-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("assets/interest-driver-background.webp") center 44% / cover no-repeat;
+  opacity: .12;
+  pointer-events: none;
+}
 .questionnaire { max-width: 780px; padding-block: 48px; }
 .questionnaire h1 { margin-bottom: 18px; }
 .questionnaire fieldset { border: 1px solid var(--line); border-radius: 14px; margin: 0 0 20px; padding: 18px; }
@@ -19,7 +33,7 @@
 }
 </style>
 </head>
-<body>
+<body class="interest-page">
 <header class="masthead">
   <a class="brand" href="/"><img src="assets/sec-official-logo.webp" width="680" height="834" alt="Stuttgart Endurance Club"></a>
   <a class="action" href="/">Back to Home</a>
