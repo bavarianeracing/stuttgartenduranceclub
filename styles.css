@@ -434,7 +434,7 @@ main .inner h1::before {
   background: #f5f5f6;
 }
 
-.footer-instagram {
+.countdown-instagram {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -444,4 +444,20 @@ main .inner h1::before {
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
-.footer-instagram svg { flex: none; }
+.countdown-instagram svg { flex: none; }
+
+.event-countdown { position: relative; }
+.countdown-instagram {
+  position: absolute;
+  inset-inline-end: var(--gutter);
+  top: 50%;
+  transform: translateY(-50%);
+  color: inherit;
+}
+@media (max-width: 760px) {
+  .countdown-instagram {
+    position: static;
+    transform: none;
+    margin-top: 2px;
+  }
+}
