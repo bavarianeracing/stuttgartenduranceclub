@@ -52,3 +52,14 @@
   .about-profile-content { grid-template-columns: minmax(0, 1fr); }
   .about-portrait { max-width: 340px; }
 }
+
+.about-profile-moze .about-backdrop {
+  inset: 0 0 auto auto;
+  width: min(82%, 1020px);
+  height: auto;
+  opacity: .33;
+  mask-image: linear-gradient(to bottom, #000 20%, transparent 100%);
+}
+@media (max-width: 650px) {
+  .about-profile-moze .about-backdrop { width: 100%; }
+}
